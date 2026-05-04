@@ -1,0 +1,3 @@
+Primera linea del archivo de ejemplo.
+Segunda linea para comprobar la lectura.
+Tercera linea para ver varias filas en consola.
